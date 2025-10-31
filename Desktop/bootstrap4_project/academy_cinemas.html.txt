@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academy Cinemas</title>
+
+    <!-- ✅ Bootstrap CSS -->
+    <link 
+      rel="stylesheet" 
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <!-- Custom CSS file (optional) -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navbar Section -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="#">Academy Cinemas</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Showtimes</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Deals</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="jumbotron text-center bg-light mt-3">
+        <h1 class="display-4">Welcome to Academy Cinemas</h1>
+        <p class="lead">Your favorite place to watch new and classic movies!</p>
+        <a href="#" class="btn btn-primary btn-lg">Buy Tickets</a>
+    </header>
+
+    <!-- Movie Section -->
+    <div class="container my-5">
+        <div class="row">
+            <!-- Movie 1 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/movie1.jpg" class="card-img-top" alt="Movie 1">
+                    <div class="card-body">
+                        <h5 class="card-title">The Adventure Begins</h5>
+                        <p class="card-text">Join the heroes in an epic journey full of challenges and surprises.</p>
+                        <a href="#" class="btn btn-success">Buy Tickets</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 2 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/movie2.jpg" class="card-img-top" alt="Movie 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Lost in Time</h5>
+                        <p class="card-text">A thrilling time-travel adventure that will keep you guessing.</p>
+                        <a href="#" class="btn btn-success">Buy Tickets</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 3 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/movie3.jpg" class="card-img-top" alt="Movie 3">
+                    <div class="card-body">
+                        <h5 class="card-title">The Mystery Island</h5>
+                        <p class="card-text">Discover the secrets hidden deep within a mysterious island.</p>
+                        <a href="#" class="btn btn-success">Buy Tickets</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2025 Academy Cinemas | Designed by Hayder Hasan</p>
+    </footer>
+
+    <!-- ✅ Bootstrap JS and jQuery -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
